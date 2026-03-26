@@ -1,0 +1,79 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --text:1.5rem;
+    --head: calc(1rem + 5 vw);
+}
+body{
+    font-family: "Poppins" , sans-serif;
+}
+.Hero-section{
+    min-height: 100vh;
+    background: linear-gradient(black, transparent),url(https://images.unsplash.com/photo-1550547660-d9450f859349?q=80&w=765&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    z-index: 2;
+ 
+}
+
+.Navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 10vh;
+    color: white;
+    padding: 0rem 1rem ;
+}
+.Navbar ul{
+    list-style: none;
+}
+.Navbar ul li{
+    display: inline-block;
+    margin-left: 3rem;
+    font-size: var(--text);
+}
+.Navbar ul li a{
+text-decoration: none;
+color: rgb(241, 219, 219);
+}
+.hero-text {
+    color: white;
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.hero-text::before{
+    content: '';
+    position: absolute;
+    width: 100%;
+    background: rgb(22, 22, 22);
+    z-index: 1;
+    top: 0;
+    opacity: 07;
+}
+.hero-text a {
+    color: white;
+    background:rgb(63, 63, 33);
+    font-weight: 900;
+    padding: 0rem 0rem;
+    margin: 0.8rem auto;
+    font-size: var(--text);
+    display: block;
+    transition: opacity 250ms linear;
+}
+.hero-text a:hover{
+opacity: 0.8;
+}
+.hero-text h2{
+    font-size: var(--head);
+}
+.hero-text p{
+    font-size: 1rem;
+}
