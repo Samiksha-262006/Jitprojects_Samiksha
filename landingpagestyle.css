@@ -18,7 +18,7 @@ body{
     background-position: center;
     position: relative;
     z-index: 2;
- 
+  animation: slide 1s ease-in-out;
 }
 
 .Navbar{
@@ -26,9 +26,19 @@ body{
     justify-content: space-between;
     align-items: center;
     height: 10vh;
-    color: white;
+    color: rgb(224, 18, 18);
+     transform: translateY(-100%);
     padding: 0rem 1rem ;
+    animation: movedown 850ms ease-in 1s forwards;
 }
+@keyframes movedown{
+    from{
+        transform: translateY(-100%);
+    }to{
+         transform: translateY(0%);
+    }
+}
+    
 .Navbar ul{
     list-style: none;
 }
@@ -36,10 +46,15 @@ body{
     display: inline-block;
     margin-left: 3rem;
     font-size: var(--text);
+    font-size: 20px;
 }
 .Navbar ul li a{
 text-decoration: none;
 color: rgb(241, 219, 219);
+border: 2px solid transparent;
+}
+.Navbar ul li a:hover{
+border-bottom: 2px solid white;
 }
 .hero-text {
     color: white;
@@ -48,6 +63,14 @@ color: rgb(241, 219, 219);
     flex-direction: column;
     justify-content: center;
     align-items: center;
+   
+}
+@keyframes slide{
+    from{
+        transform: translateX(-100%);
+    }to{
+         transform: translateX(0%);
+    }
 }
 .hero-text::before{
     content: '';
@@ -60,7 +83,7 @@ color: rgb(241, 219, 219);
 }
 .hero-text a {
     color: white;
-    background:rgb(63, 63, 33);
+    background:rgba(63, 58, 4, 0.637);
     font-weight: 900;
     padding: 0rem 0rem;
     margin: 0.8rem auto;
