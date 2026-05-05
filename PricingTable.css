@@ -1,0 +1,42 @@
+.Pricing-Container{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    padding: 50px;
+    font-family: sans-serif;
+}
+.Pricing-Card{
+    border: 1px solid #ddd;
+    padding: 30px;
+    border-radius: 10px;
+    width: 250px;
+    text-align: center;
+    transition: all 0.3s ease;/*Smooth interaction*/
+}
+/*Hover Interaction*/
+.Pricing-Card:hover{
+transform: translateY(-10px);
+box-shadow: 0 10px 20px rgba(0,0,0,0,0.2);
+border-color: #007bff;
+}
+.price{
+    font-size: 2rem;
+    font-weight: bold;
+}
+.Price Span{
+    font-size: 1rem;
+    color: #666;
+}
+.btn{
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: Pointer;
+    margin-top: 15px;
+}
+/*Highlighted Plan Styling*/
+.featured {
+    border: 2px solid #007bff;
+}

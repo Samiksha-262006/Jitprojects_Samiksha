@@ -1,0 +1,17 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+}
+.Container{
+    display: grid;
+    grid-template-columns:100fr 70fr 10fr ;
+    gap: 20px;
+    padding: 20px;
+    cursor: cell;
+}
+.Box{
+    background-color: rgb(211, 183, 236);
+    padding: 40px;
+    text-align: center;
+    font-size: 20px;
+   cursor: grab;
+}

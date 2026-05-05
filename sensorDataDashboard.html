@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="sensorDataDashboard.css">
+    <title>Instrumentation Monitoring</title>
+</head>
+<body>
+    <div class="dashboard">
+<header class="dashboard-header">
+    <h1>Instrumentation Monitoring</h1>
+</header>
+<div class="Sensor-container">
+    <div class="card card-temp">
+        <h3><i class="icon-thermometer"></i>Tempreture🌡️</h3>
+        <div class="value" id="temp-val">
+            <span class="number">24.5</span>
+            <span class="unit">&deg;C</span>
+        </div>
+        <p>Status:<span class="Status Status-ok">Normal</span></p>
+    </div>
+    <div class="card card-press">
+        <h3><i class="icon-guage"></i>Pressure⏱️</h3>
+<div class="value" id="press-val"><span class="number">101.3</span><span class="unit">kPa</span>
+</div>
+<p>Status:<span class="status status-warning">Alert</span></p>
+    </div>
+</div>
+</div>
+</body>
+</html>
